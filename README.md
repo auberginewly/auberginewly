@@ -8,8 +8,8 @@ B.S. in Cybersecurity, 2024–2028
 
 ## Internships
 
-- **VAST** · Present
-- **Kuaishou · 快手** · AI IDE / Coding Agent · 2026
+- **VAST** · 2026.12 – Present
+- **Kuaishou · 快手** · AI IDE / Coding Agent · 2026.09 – 2026.12
 - **Interdime** · Photon Web / iOS · 2026.05 – 2026.08
 
 ## Open Source
